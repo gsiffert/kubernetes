@@ -6,11 +6,11 @@ go 1.13
 
 require (
 	github.com/blang/semver v3.5.0+incompatible
-	github.com/google/go-cmp v0.3.0
-	github.com/prometheus/client_golang v1.0.0
+	github.com/google/go-cmp v0.5.5
+	github.com/prometheus/client_golang v1.11.1
 	github.com/prometheus/client_model v0.2.0
-	github.com/prometheus/common v0.4.1
-	github.com/prometheus/procfs v0.0.2
+	github.com/prometheus/common v0.26.0
+	github.com/prometheus/procfs v0.6.0
 	github.com/spf13/pflag v1.0.5
 	github.com/stretchr/testify v1.4.0
 	k8s.io/apimachinery v0.0.0
